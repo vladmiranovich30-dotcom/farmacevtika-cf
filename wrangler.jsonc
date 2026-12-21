@@ -1,0 +1,17 @@
+{
+  "name": "farmacevtika",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/img/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "farmacevtika-db",
+      "database_id": "ВСТАВЬТЕ-СЮДА-ID-БАЗЫ"
+    }
+  ]
+}
